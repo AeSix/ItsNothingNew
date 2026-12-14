@@ -1,0 +1,21 @@
+[ItsNothingNew]
+Copyright [2026, 2027] [Jeremy Denslinger, AKA AeSix]
+
+This product includes software and hardware designs developed by [Jeremy Denslinger] ([https://github.com/AeSix/ItsNothingNew/]).
+
+- Software components are licensed under the Apache License, Version 2.0 (see LICENSE-SOFTWARE).
+- Hardware design files are licensed under the CERN Open Hardware Licence Version 2 - Permissive (see LICENSE-HARDWARE).
+
+=========================================================================
+Additional Contributor Copyrights
+=========================================================================
+Portions of this project are copyrighted by their respective contributors:
+\\copy & paste the below line, uncomment, and add the required details
+\\- Copyright [YEAR] [CONTRIBUTOR NAME] ([OPTIONAL LINK OR HANDLE]) - [Brief description, e.g., PCB layout / USB driver]
+
+=========================================================================
+Third-Party Components
+=========================================================================
+This project incorporates third-party open-source components:
+\\copy & paste the below line, uncomment, and add the required details
+\\- [Library/Footprint Name] - Copyright [YEAR] [Author], licensed under [License Name].
