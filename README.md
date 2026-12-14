@@ -19,3 +19,16 @@ Check "tech_details" file for specifics regarding each of these.
 
 I will be working on this project with 2 distinct objects: a DIY project anyone can tinker with and build in their own way - and a commercialized version that will allow for a standards approach.  Basically, if you DIY for your own use, you can change the hardware specs as you see fit, but if you want to make it compatible with others, using the commercilized specs will be required, for the most part. To clarify, I'm calling it commercialized, because I do intend to have readers and blank carts for sale, and hope others will publish their own content on the format at some point as well. 
 
+Required for view:
+## License
+
+This project uses a dual-license structure to cover both software and physical hardware designs:
+
+* **Software & Firmware (`Apache-2.0`):** All source code, firmware, scripts, and software documentation (located in `/software`, `/firmware`, etc.) are licensed under the **Apache License, Version 2.0**. See [LICENSE-SOFTWARE](LICENSE-SOFTWARE) for the full text.
+* **Hardware Designs (`CERN-OHL-P-2.0`):** All schematics, PCB layouts, Gerber files, Bills of Materials (BOM), and 3D CAD/enclosure files (located in `/hardware`, `/cad`, etc.) are licensed under the **CERN Open Hardware Licence Version 2 - Permissive**. See [LICENSE-HARDWARE](LICENSE-HARDWARE) for the full text.
+
+### Attribution Requirements
+Commercial and non-commercial redistribution is permitted under both licenses provided that you:
+1. Retain all original copyright, patent, trademark, and attribution notices.
+2. Include a copy of the relevant license (`LICENSE-SOFTWARE` and/or `LICENSE-HARDWARE`) and the [NOTICE](NOTICE) file with any distributed software, source files, or hardware documentation.
+3. Document any modifications made to the original source code or hardware design files.
