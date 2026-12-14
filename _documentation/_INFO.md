@@ -3,7 +3,7 @@
 ## Hardware Docs
 * **Cartridge.md** — Details the SPI/SDIO/I2C channels needed for various storage chips/media. Excludes USB.
 * **Chassis.md** — Details the physical cartridge shape, dimensions, connectors, and enclosure specifications.
-* **Mega-HAT.md** — Details the circuit breakouts, signal processing, and physical connections to a Raspberry Pi 5.
+* **Mega-HAT.md** — Details the circuit breakouts, signal processing, and physical connections to a Pi 5.
 * **Interface.md** — Includes physical circuit and connection descriptions (e.g., plug & socket, pin & header).
 
 ## Software Docs
@@ -14,6 +14,5 @@
 
 ## Firmware / Pi Docs
 * **Device-Tree.md** — Any alterations to the Raspberry Pi 5 device tree that may be needed.
-* **Device-Conf.md** — Any other configuration changes for the Raspberry Pi 5 or the installed OS for INN to work as intended.
-* **Mega-HAT.md** — Describes any firmware that may be needed for the Mega-HAT. Should remain unused, hopefully!
-Documentation for ItsNothingNew:
+* **Device-Conf.md** — Any other conf changes for Pi 5 or the installed OS for INN to work as intended.
+* **Mega-HAT.md** — Describes any possible firmware for the Mega-HAT. Should remain unused, hopefully!
