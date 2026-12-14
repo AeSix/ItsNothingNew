@@ -1,0 +1,1 @@
+I don't intend to have any firmware, however I'm creating this directory in the event firmware is needed... yes it's technically a form of software, but I would like to keep anything being written to a chip separate from that being installed or run in an OS (or as a baremetal OS-like)
